@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Donate - KidKind</title>
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+                <div class="logo-icon">👶</div>
+                <div>
+                    <div class="logo-text">KidKind</div>
+                    <div class="logo-tagline">DONATE LITTLE HELP A LOAD</div>
+                </div>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="stories.html">Stories</a></li>
+                <li><a href="donate.html">Donate</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <a href="donate.html" class="btn btn-primary">DONATE NOW</a>
+                <div class="nav-toggle" id="navToggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Donate to KidKind</h1>
+            <p>Your contribution makes a real difference in the lives of children in Uganda</p>
+        </div>
+    </section>
+
+    <!-- Donation Tabs -->
+    <section class="donation-tabs">
+        <div class="container">
+            <div class="tab-buttons">
+                <button class="tab-btn active" data-tab="monetary">Monetary Donation</button>
+                <button class="tab-btn" data-tab="material">Material Donation</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Monetary Donation Section -->
+    <section class="donation-section" id="monetary-tab">
+        <div class="container">
+            <div class="donation-content">
+                <div class="donation-info">
+                    <h2>Make a Monetary Donation</h2>
+                    <p>Your financial contribution helps us provide essential services to children in Uganda. Every dollar makes a difference.</p>
+                    
+                    <div class="donation-benefits">
+                        <div class="benefit-item">
+                            <i class="fas fa-shield-alt"></i>
+                            <span>Secure Payment</span>
+                        </div>
+                        <div class="benefit-item">
+                            <i class="fas fa-chart-line"></i>
+                            <span>Impact Tracking</span>
+                        </div>
+                        <div class="benefit-item">
+                            <i class="fas fa-receipt"></i>
+                            <span>Tax Receipt</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="donation-form">
+                    <h3>Choose Your Donation Amount</h3>
+                    <div class="amount-buttons">
+                        <button class="amount-btn" data-amount="25">$25</button>
+                        <button class="amount-btn" data-amount="50">$50</button>
+                        <button class="amount-btn" data-amount="100">$100</button>
+                        <button class="amount-btn" data-amount="250">$250</button>
+                        <button class="amount-btn" data-amount="500">$500</button>
+                        <button class="amount-btn" data-amount="1000">$1000</button>
+                    </div>
+                    
+                    <div class="custom-amount">
+                        <input type="number" placeholder="Enter custom amount" id="customAmount">
+                    </div>
+                    
+                    <button class="btn btn-primary" onclick="processPayPalDonation()">
+                        <i class="fab fa-paypal"></i> Donate with PayPal
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Material Donation Section -->
+    <section class="donation-section" id="material-tab" style="display: none;">
+        <div class="container">
+            <div class="donation-content">
+                <div class="donation-info">
+                    <h2>Donate Material Items</h2>
+                    <p>Help us by donating essential items that children need. Your material donations go directly to those who need them most.</p>
+                    
+                    <div class="needed-items">
+                        <h3>Most Needed Items</h3>
+                        <div class="items-list">
+                            <div class="needed-item">School Supplies</div>
+                            <div class="needed-item">Clothing</div>
+                            <div class="needed-item">Medical Supplies</div>
+                            <div class="needed-item">Food Items</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="donation-form">
+                    <h3>Material Donation Form</h3>
+                    <form id="materialDonationForm">
+                        <div class="form-group">
+                            <input type="text" name="name" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" name="email" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" name="item" placeholder="Item Description" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="number" name="quantity" placeholder="Quantity" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" name="carrier" placeholder="Shipping Carrier" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" name="trackingNumber" placeholder="Tracking Number (if available)" id="trackingNumber">
+                        </div>
+                        <div class="form-group">
+                            <textarea name="message" placeholder="Additional Message (Optional)" rows="4"></textarea>
+                        </div>
+                        
+                        <div class="shipping-info">
+                            <h4>Shipping Address</h4>
+                            <p>Please ship items to:</p>
+                            <p><strong>KidKind Uganda</strong><br>
+                            PO Box 197454<br>
+                            Uganda Kampala<br>
+                            Nayiga leilah</p>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary">
+                            <i class="fas fa-box"></i> Submit Donation
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Donation Tracking -->
+    <section class="donation-tracking">
+        <div class="container">
+            <div class="tracking-content">
+                <h2>Track Your Donation</h2>
+                <p>Enter your tracking ID to see the status of your material donation</p>
+                <div class="tracking-form">
+                    <input type="text" id="trackingIdInput" placeholder="Enter your tracking ID">
+                    <button class="btn btn-primary" onclick="trackDonation()">Track Donation</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Donation Impact Images -->
+    <section class="donation-impact">
+        <div class="container">
+            <div class="section-header">
+                <h2>Your Donation Impact</h2>
+                <p>See how your contributions make a difference</p>
+            </div>
+            <div class="impact-grid">
+                <div class="impact-item">
+                    <img src="images/medical-support.jpg?v=1" alt="Medical impact" style="width: 100%; height: 250px; object-fit: cover; border-radius: 10px;">
+                    <div class="impact-overlay">
+                        <h3>Healthcare Impact</h3>
+                        <p>Your donations provide essential medical care</p>
+                    </div>
+                </div>
+                <div class="impact-item">
+                    <img src="images/food-support.jpg?v=1" alt="Food impact" style="width: 100%; height: 250px; object-fit: cover; border-radius: 10px;">
+                    <div class="impact-overlay">
+                        <h3>Nutrition Impact</h3>
+                        <p>Ensuring children have nutritious meals</p>
+                    </div>
+                </div>
+                <div class="impact-item">
+                    <img src="images/children-with-books.jpg?v=1" alt="Education impact" style="width: 100%; height: 250px; object-fit: cover; border-radius: 10px;">
+                    <div class="impact-overlay">
+                        <h3>Education Impact</h3>
+                        <p>Supporting children's learning journey</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>About KidKind</h3>
+                    <p>Changing lives of children in Uganda, one contribution at a time. We are dedicated to providing education, healthcare, and hope for a brighter future.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <p><a href="index.html">Home</a></p>
+                    <p><a href="about.html">About Us</a></p>
+                    <p><a href="donate.html">Donate</a></p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 KidKind. All rights reserved. | Changing lives of children in Uganda, one contribution at a time.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="scripts/main.js"></script>
+    <script src="scripts/donate.js"></script>
+</body>
+</html>

@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Most Demanded Items - KidKind</title>
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+                <div class="logo-icon">👶</div>
+                <span class="logo-text">KidKind</span>
+            </div>
+            <div class="nav-toggle" id="navToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="causes.html">Causes</a></li>
+                <li><a href="stories.html">Stories</a></li>
+                <li><a href="donate.html">Donate</a></li>
+                <li><a href="contact.html">Contact & Feedback</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Most Demanded Items</h1>
+            <p>These are the items children in Uganda need most urgently</p>
+        </div>
+    </section>
+
+    <!-- Most Demanded Items Grid -->
+    <section class="demanded-items">
+        <div class="container">
+            <div class="items-grid" id="demandedItemsGrid">
+                <!-- Items will be loaded dynamically -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="cta">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Ready to Help?</h2>
+                <p>Choose an item from our most demanded list and make a material donation</p>
+                <div class="cta-buttons">
+                    <a href="donate.html" class="btn btn-primary btn-large">
+                        <i class="fas fa-box"></i> Donate Items
+                    </a>
+                    <a href="donate.html" class="btn btn-outline btn-large">
+                        <i class="fas fa-heart"></i> Make Monetary Donation
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <i class="fas fa-hands-helping"></i>
+                        <span>KidKind</span>
+                    </div>
+                    <p>Changing lives of children in Uganda, one contribution at a time.</p>
+                    <div class="social-links">
+                        <a href="https://facebook.com/kidkind" target="_blank"><i class="fab fa-facebook"></i></a>
+                        <a href="https://www.instagram.com/kidkind_charity?igsh=MXZxZWYxNTh3ZXAyaA==" target="_blank"><i class="fab fa-instagram"></i></a>
+                        <a href="https://www.tiktok.com/@kidkind_charity?_t=ZS-90VqtHvXYkp&_r=1" target="_blank"><i class="fab fa-tiktok"></i></a>
+                        <a href="https://wa.me/256756188926" target="_blank"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="stories.html">Stories</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 KidKind. All rights reserved. | <a href="#">Privacy Policy</a> | <a href="#">Terms of Service</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="scripts/data.js"></script>
+    <script src="scripts/main.js"></script>
+    <script src="scripts/demanded-items.js"></script>
+</body>
+</html>
